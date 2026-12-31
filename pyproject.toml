@@ -15,7 +15,7 @@ authors = [
 dependencies = [
     "setuptools",
     "bidict",
-    "black==25.1.0",
+    "black==26.10.1",
     "boolean.py",
     "chevron",
     "cmake",

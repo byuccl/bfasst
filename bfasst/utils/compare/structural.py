@@ -338,10 +338,8 @@ class StructuralCompare:
                         )
                         for prop in self.get_properties_for_type(instance.cell_type):
                             logging.error("  %s: %s", prop, instance.properties[prop])
-                        raise StructuralCompareError(
-                            f"Not equivalent. {instance_name} \
-                            has no possible match in the netlist."
-                        )
+                        raise StructuralCompareError(f"Not equivalent. {instance_name} \
+                            has no possible match in the netlist.")
 
                 self.possible_matches[instance_name] = set(instances_matching)
             with open(self.possible_matches_cache_path, "wb") as f:

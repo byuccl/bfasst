@@ -6,7 +6,6 @@ import json
 from pathlib import Path
 from typing import Dict, Optional, Tuple, List
 
-
 # =============================================================================
 # ---------- Configuration: put your build roots here ----------
 # Each entry should point to the top-level design directory that contains

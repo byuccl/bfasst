@@ -205,7 +205,7 @@ class ConformalCompare:
             f" -Logfile {self.LOG_FILE_NAME} -NOGui"
         )
 
-        (stdin, stdout, stderr) = client.exec_command(
+        stdin, stdout, stderr = client.exec_command(
             cmd, timeout=float(bfasst.config.CONFORMAL_TIMEOUT)
         )
 
